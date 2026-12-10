@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { BarChart3, Search, Utensils, Wallet } from 'lucide-react';
-import { getSupabase } from '@/lib/supabase';
+import { getSupabase } from '@/lib/supabase/client';
 import { Dish, Place, Visit } from '@/lib/types';
 import { Stars } from '@/components/ui';
 type DishRow = Dish & { place?: Place; photoUrl?: string };

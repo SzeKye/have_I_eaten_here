@@ -3,7 +3,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { ArrowDownUp, ArrowRight, MapPin, Search, Shuffle, SlidersHorizontal, Sparkles } from 'lucide-react';
-import { getSupabase } from '@/lib/supabase';
+import { getSupabase } from '@/lib/supabase/client';
 import { Dish, Place, Visit } from '@/lib/types';
 import { PriceTier, Stars } from '@/components/ui';
 

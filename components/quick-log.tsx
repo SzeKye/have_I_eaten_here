@@ -1,7 +1,7 @@
 'use client';
 import { ChangeEvent, FormEvent, useEffect, useMemo, useState } from 'react';
 import { Camera, Check, ChevronDown, Plus, Search, X } from 'lucide-react';
-import { getSupabase } from '@/lib/supabase';
+import { getSupabase } from '@/lib/supabase/client';
 import { Place } from '@/lib/types';
 import { Field, inputClass } from '@/components/ui';
 type DishDraft = { name: string; price: string; rating: string; would_reorder: boolean; notes: string; photo: File | null };

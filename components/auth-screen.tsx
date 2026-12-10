@@ -1,7 +1,7 @@
 'use client';
 import { FormEvent, useState } from 'react';
 import { ArrowRight, LockKeyhole, Mail, UtensilsCrossed } from 'lucide-react';
-import { getSupabase } from '@/lib/supabase';
+import { getSupabase } from '@/lib/supabase/client';
 export function AuthScreen({ configured }: { configured: boolean }) {
   const [mode, setMode] = useState<'in' | 'up'>('in');
   const [email, setEmail] = useState('');

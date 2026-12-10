@@ -3,7 +3,7 @@ import { FormEvent, useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { ArrowLeft, Edit3, MapPin, Save } from 'lucide-react';
-import { getSupabase } from '@/lib/supabase';
+import { getSupabase } from '@/lib/supabase/client';
 import { Dish, Place, Visit } from '@/lib/types';
 import { Field, inputClass, PriceTier, Stars } from '@/components/ui';
 

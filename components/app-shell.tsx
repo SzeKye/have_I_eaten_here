@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { BookOpen, LogOut, Plus, UtensilsCrossed } from 'lucide-react';
-import { getSupabase } from '@/lib/supabase';
+import { getSupabase } from '@/lib/supabase/client';
 import { AuthScreen } from '@/components/auth-screen';
 import { QuickLog } from '@/components/quick-log';
 
