@@ -10,3 +10,9 @@ A private, single-user restaurant and dish notebook built with Next.js App Route
 4. Start the app with npm run dev.
 
 Email/password sign-in and sign-up use Supabase Auth. Dish photos are stored in the private dish-photos bucket, with paths beginning with the signed-in user's ID.
+
+## Telegram quick log
+
+Deploy the Edge Function with supabase functions deploy telegram-bot. Set these Edge Function secrets: WEBHOOK_SECRET, ALLOWED_CHAT_ID, OWNER_USER_ID, SUPABASE_SERVICE_ROLE_KEY, and TELEGRAM_BOT_TOKEN. Supabase supplies SUPABASE_URL to the function runtime.
+
+Register the deployed function URL with Telegram's setWebhook method and set its secret_token to the same value as WEBHOOK_SECRET. The function checks that header and the configured chat ID before it reads a message. Send /help to see the supported one-line format.
